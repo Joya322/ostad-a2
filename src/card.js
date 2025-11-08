@@ -3,14 +3,12 @@ import styled from "styled-components";
   padding: 20px;
   border: 1px solid skyblue;
   border-radius: 12px;
-  width: 350px;
-  margin: auto;
-  box-shadow: 0 0 12px #ddd;
+  box-shadow: 12px 12px 12px ${(props)=>props.theme.shadowColor};
   background-color: ${(props) => props.theme.primaryColor};
 
   img {
     border: 1px solid skyblue;
-    width: 100%;
+    
     border-radius: 12px;
   }
 
@@ -35,6 +33,11 @@ import styled from "styled-components";
     background-color: ${(props) => props.theme.secondaryColor};
     color: white;
     cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover{
+        background-color: ${(props)=>props.theme.hoverColor}
+    }
   }
 `;
 export default Card;
